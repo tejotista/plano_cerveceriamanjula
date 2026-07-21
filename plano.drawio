@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-07-21T00:00:00.000Z" agent="Mozilla/5.0" version="21.1.2" etag="soloaire-layout-definitivo" type="device">
+  <diagram name="Plano Cervecería Soloaire" id="plano_cerveceria">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Perímetro del Local (525 cm x 462 cm) -->
+        <mxCell id="room_perimeter" value="Microcervecería Soloaire (Largo: 525 cm x Ancho: 462 cm)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=3;fontStyle=1;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="100" y="80" width="550" height="480" as="geometry" />
+        </mxCell>
+        
+        <!-- Pared Superior: Mesada, Bacha, Baño y Entrada -->
+        <mxCell id="sink_counter" value="Mesada + Bacha Industrial (1m x 0.50m)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="120" y="90" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="bathroom" value="Cuarto de Baño Cerrado" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="280" y="90" width="120" height="90" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="entrance" value="Entrada: Puerta de Reja + Puerta de Vidrio Interior" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="420" y="90" width="210" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- Tablero Aéreo Perforado (Pegboard) -->
+        <mxCell id="pegboard" value="Tablero Aéreo Perforado (Herramientas y Mangueras)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="280" y="190" width="120" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- Zona de Cocción (Pared Izquierda: 3 Ollas y Modular) + Gas abajo -->
+        <mxCell id="brewhouse" value="Brewhouse: 3 Ollas + Mueble Modular" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="110" y="180" width="80" height="260" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="gas_point" value="Punto de Gas (120 cm desde Bacha)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="115" y="450" width="70" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- Pared Derecha: Ventanal, Fermentadores y Palet de Malta -->
+        <mxCell id="window_wall" value="Ventanal Gigante (Luz Natural)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#01579b;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="630" y="140" width="20" height="360" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="fermenters" value="2 Fermentadores Cónico-Cilíndricos" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundFill=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="490" y="160" width="110" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="malt_pallet" value="Palet de Madera + Bolsas de Malta" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="490" y="300" width="110" height="60" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="chiller" value="Chiller de Enfriado (1x1x1m)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="510" y="380" width="90" height="70" as="geometry" />
+        </mxCell>
+        
+        <!-- Pared Inferior: Heladera Gigante para Barriles (2.60m) -->
+        <mxCell id="big_fridge" value="Heladera Gigante para Barriles (2.60m)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="490" width="280" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- Centro: Mesa de Trabajo para Circulación y Operación -->
+        <mxCell id="central_table" value="Mesa Central de Trabajo (Circulación y Operación)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="290" y="270" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
